@@ -1,0 +1,9 @@
+numpy
+opencv-contrib-python
+zxing-cpp
+qrcode
+
+# only for detector_eval.py with an ONNX model:
+# onnxruntime
+# only for `verify.py fit --builtin-negs`:
+# scikit-image

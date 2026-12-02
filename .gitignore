@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+flightlogs/
+*.mp4
+*.avi
+*.log
+.venv/
+.ipynb_checkpoints/
