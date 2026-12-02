@@ -6,9 +6,9 @@ Team DRONA (TKMCE) - code and docs for ADDC 2027.
 
 | Folder | What's in it |
 |---|---|
-| `flight/` | On-drone flight scripts (Pi + Pixhawk, pymavlink). |
+| `flight/` | On-drone flight scripts (Pi + Pixhawk, pymavlink). `tests/` = custom_test12-16 + sim/probes, `moves/` = early move/path scripts, `servers/` = telemetry/video servers. |
 | `vision/qr_bench/` | QR detection/decoding test bench, retraining pipeline and Pi benchmark. See its own README. |
-| `docs/` | Team docs (recruitment tasks etc). |
+| `docs/` | Team docs (recruitment tasks etc). `docs/flight/` = how the scripts work + field checklist. |
 
 ## flight/takeoff_hover_land.py
 
